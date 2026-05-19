@@ -64,7 +64,7 @@ async def main():
         pseudo = input("Choisissez votre pseudo : ")
 
     # Adresse pour les tests locaux. Vous la remplacerez par l'URL Render (ex: wss://://onrender.com)
-    uri = "ws://localhost:8765"
+    uri = "wss://chat-app-jbgm.onrender.com"
     
     print(f"[Système] Connexion au serveur à l'adresse {uri}...")
     try:
